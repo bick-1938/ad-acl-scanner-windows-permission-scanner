@@ -1,0 +1,1 @@
+# ad-acl-scanner-windows-permission-scanner
